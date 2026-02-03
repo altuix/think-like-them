@@ -1,0 +1,23 @@
+.item {
+  width: 171px;
+  height: 51px;
+  background-color: #b056ed;
+  border-color: white;
+  border-style: solid;
+  border-width: 0;
+  box-sizing: border-box;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 37px;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  transition: border-width 0.1s ease-in-out;
+}
+
+.item.focused {
+  border-width: 6px;
+}

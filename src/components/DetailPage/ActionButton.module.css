@@ -1,0 +1,45 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 32px;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+  border: 3px solid transparent;
+  outline: none;
+}
+
+.primary {
+  background-color: white;
+  color: #221c35;
+}
+
+.secondary {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border-color: transparent;
+}
+
+.button.focused {
+  transform: scale(1.05);
+}
+
+.primary.focused {
+  background-color: #e0e0e0;
+  border-color: white;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.secondary.focused {
+  background-color: rgba(255, 255, 255, 0.35);
+  border-color: white;
+}
+
+.label {
+  white-space: nowrap;
+}

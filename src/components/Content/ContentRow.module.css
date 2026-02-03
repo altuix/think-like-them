@@ -1,0 +1,32 @@
+.wrapper {
+  margin-bottom: 37px;
+}
+
+.title {
+  color: white;
+  margin-bottom: 22px;
+  font-size: 27px;
+  font-weight: 700;
+  font-family: 'Segoe UI', sans-serif;
+  padding-left: 60px;
+}
+
+.scrollingWrapper {
+  overflow-x: auto;
+  overflow-y: visible;
+  flex-shrink: 1;
+  flex-grow: 1;
+  padding-left: 60px;
+}
+
+.scrollingWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollingContent {
+  display: flex;
+  flex-direction: row;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-right: 60px;
+}

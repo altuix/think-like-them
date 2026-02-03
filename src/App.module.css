@@ -1,0 +1,26 @@
+.container {
+  background-color: #221c35;
+  width: 1440px;
+  height: 810px;
+  display: flex;
+  flex-direction: row;
+}
+
+:global(*) {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:global(body) {
+  background-color: #1a1425;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+:global(::-webkit-scrollbar) {
+  display: none;
+}
